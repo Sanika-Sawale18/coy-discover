@@ -2,36 +2,6 @@
 
 A swipe-based **Discover** tab built for the Coy SDE intern assignment. It sits next to a blank **Home** tab and a **Matches** tab, and keeps Coy's core promise: **nobody learns who liked them unless it's mutual.**
 
-Stack: Next.js 14 (App Router) with API routes, a JSON-file datastore, framer-motion for gestures. Mobile-first.
-
-## Contents
-- [Quick start](#quick-start)
-- [Features](#features)
-- [API reference](#api-reference)
-- [Privacy design](#privacy-design)
-- [Architecture](#architecture)
-- [Tests](#tests)
-- [Known limitations and next steps](#known-limitations-and-next-steps)
-- [Part A: Feature suggestions](#part-a-feature-suggestions)
-
-## Quick start
-
-Requires Node.js 18 or newer.
-
-```bash
-npm install
-npm run dev
-```
-
-Open <http://localhost:3000/discover>. For the best view, use your browser's device toolbar (F12, then Ctrl+Shift+M) and pick a phone size.
-
-| Command | What it does |
-| --- | --- |
-| `npm run dev` | Start the dev server. |
-| `npm run build && npm start` | Production build and server. |
-| `npm run seed` | Reset the data (clears all swipes and matches). The data is also created automatically on first request. |
-| `npm test` | Run the backend tests. |
-
 ### Demo tips
 - 10 of the 40 seeded profiles have already liked you. Keep liking people and a match will appear quickly.
 - When you run out of profiles, click **Reset demo data** on the empty screen to start over.
@@ -161,8 +131,6 @@ Uses Node's built-in test runner. The tests cover the following:
 - **Possible additions:** an undo for the last pass, filters (age, city), and a "who's new" indicator that doesn't depend on likes.
 
 ## Part A: Feature suggestions
-
-*Based on Coy's FAQ and my use of the app: [add 1-2 lines here about what you actually noticed in the sign-up, invite or extra-slots screens].*
 
 ### 1. Earn extra crush slots by inviting friends
 **What it does:** Each friend who joins through your invite link earns you a free crush slot, up to a cap (for example 3 extra). The slot is credited when the friend joins, regardless of who they add.
